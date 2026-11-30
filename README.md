@@ -94,15 +94,14 @@ python student_performance_analysis.py
 
 ### Selected visualisations
 
-| Score distributions | Correlation heatmap |
-|---|---|
-| ![Histograms](outputs/charts/01_histograms.png) | ![Heatmap](outputs/charts/06_correlation_heatmap.png) |
 
-| Test preparation | Reading vs writing |
-|---|---|
-| ![Bar chart](outputs/charts/02_bar_chart_test_prep.png) | ![Scatter](outputs/charts/04_scatter_reading_writing.png) |
 
-[Image Alt](image_url)
+[Image Alt](https://github.com/riddz08/Student-Performance-In-Exams/blob/82cc37dee9fd8f3bd631fd9b45bdfb2e021da010/01_average_scores.png)
+
+[Image Alt]()
+
+[Image Alt]()
+
 ## 8. Engineered features
 
 `total_score`, `average_score`, `writing_reading_gap`, `math_vs_verbal_gap`, `subjects_above_60`, `score_std`, `strongest_subject`, `weakest_subject`, `performance_grade`, `pass_all_subjects`, `high_achiever`, plus encoded columns (`gender_male`, `lunch_standard`, `test_prep_completed`, `parent_edu_level`, one-hot race/ethnicity) and scaled versions of the score columns.
