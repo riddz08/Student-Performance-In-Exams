@@ -102,8 +102,7 @@ python student_performance_analysis.py
 |---|---|
 | ![Bar chart](outputs/charts/02_bar_chart_test_prep.png) | ![Scatter](outputs/charts/04_scatter_reading_writing.png) |
 
-Interactive Plotly charts are saved as HTML files in `outputs/charts/` (download and open them in a browser).
-
+[Image Alt](image_url)
 ## 8. Engineered features
 
 `total_score`, `average_score`, `writing_reading_gap`, `math_vs_verbal_gap`, `subjects_above_60`, `score_std`, `strongest_subject`, `weakest_subject`, `performance_grade`, `pass_all_subjects`, `high_achiever`, plus encoded columns (`gender_male`, `lunch_standard`, `test_prep_completed`, `parent_edu_level`, one-hot race/ethnicity) and scaled versions of the score columns.
@@ -118,4 +117,4 @@ Interactive Plotly charts are saved as HTML files in `outputs/charts/` (download
 
 ## 10. Author
 
-*Your Name* - M.Tech CSE (AI), 2026 - *Your Roll No / Institute*
+RIDDHIMA SIDDHARTH - M.Tech CSE (AI), 2026 - 2613552 / CDAC Mohali
