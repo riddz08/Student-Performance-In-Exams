@@ -98,7 +98,7 @@ python student_performance_analysis.py
 
 [Image Alt](https://github.com/riddz08/Student-Performance-In-Exams/blob/82cc37dee9fd8f3bd631fd9b45bdfb2e021da010/01_average_scores.png)
 
-[Image Alt]()
+[Image Alt](https://github.com/riddz08/Student-Performance-In-Exams/blob/bf50a8be1bbde3501d1a8d05bfd518f176a28c8f/02_correlation_heatmap.png)
 
 [Image Alt]()
 
