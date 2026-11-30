@@ -95,12 +95,12 @@ python student_performance_analysis.py
 ### Selected visualisations
 
 
-
+Average scores
 [Image Alt](https://github.com/riddz08/Student-Performance-In-Exams/blob/82cc37dee9fd8f3bd631fd9b45bdfb2e021da010/01_average_scores.png)
-
+Heatmap
 [Image Alt](https://github.com/riddz08/Student-Performance-In-Exams/blob/bf50a8be1bbde3501d1a8d05bfd518f176a28c8f/02_correlation_heatmap.png)
-
-[Image Alt]()
+Score gaps
+[Image Alt](https://github.com/riddz08/Student-Performance-In-Exams/blob/5d964c8f9e897465cce896419e6124640ed8cbb8/03_reported_score_gaps.png)
 
 ## 8. Engineered features
 
